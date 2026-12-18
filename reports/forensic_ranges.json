@@ -1,0 +1,47 @@
+{
+  "ranges": {
+    "ela": {
+      "lo": 8.1825,
+      "hi": 52.2542
+    },
+    "noise": {
+      "lo": 2.0958,
+      "hi": 8.9663
+    },
+    "fft": {
+      "lo": 9.9233,
+      "hi": 31.7376
+    }
+  },
+  "detail": {
+    "ela": {
+      "lo": 8.1825,
+      "hi": 52.2542,
+      "real_median": 15.7708,
+      "manip_median": 17.3997,
+      "auc": 0.5293,
+      "separation_strength": 0.5293,
+      "informative": false
+    },
+    "noise": {
+      "lo": 2.0958,
+      "hi": 8.9663,
+      "real_median": 3.6403,
+      "manip_median": 3.6113,
+      "auc": 0.487,
+      "separation_strength": 0.513,
+      "informative": false
+    },
+    "fft": {
+      "lo": 9.9233,
+      "hi": 31.7376,
+      "real_median": 18.0008,
+      "manip_median": 18.9794,
+      "auc": 0.5283,
+      "separation_strength": 0.5283,
+      "informative": false
+    }
+  },
+  "combined_auc": 0.5349,
+  "n_samples": 1400
+}

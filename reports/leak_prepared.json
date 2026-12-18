@@ -1,0 +1,12 @@
+{
+  "mode": "prepared",
+  "n_samples": 12000,
+  "header_only_accuracy": 0.5089,
+  "header_only_auc": 0.5038,
+  "pct_real_with_exif": 0.0,
+  "pct_manipulated_with_exif": 0.0,
+  "distinct_qtables_real": 1,
+  "distinct_qtables_manipulated": 1,
+  "qtables_shared_between_classes": 1,
+  "verdict": "CLEAN - header carries no usable class signal"
+}

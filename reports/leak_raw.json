@@ -1,0 +1,12 @@
+{
+  "mode": "raw",
+  "n_samples": 12000,
+  "header_only_accuracy": 1.0,
+  "header_only_auc": 1.0,
+  "pct_real_with_exif": 96.22,
+  "pct_manipulated_with_exif": 0.0,
+  "distinct_qtables_real": 1,
+  "distinct_qtables_manipulated": 1,
+  "qtables_shared_between_classes": 0,
+  "verdict": "LEAK PRESENT - dataset is separable without looking at pixels"
+}
